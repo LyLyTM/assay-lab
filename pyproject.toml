@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assay-lab"
+version = "0.1.0"
+description = "Toy simulation of randomized spot-check certificates for sparse attention (Assay, arXiv:2612.23953)"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["assay_lab"]
